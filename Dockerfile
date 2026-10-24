@@ -9,7 +9,7 @@
 # Gemini scoring; without it the app falls back to on-device local coaching.
 
 # ---- build frontend ----
-FROM node:20-alpine AS build
+FROM node:22-alpine AS build
 WORKDIR /app
 RUN apk add --no-cache curl
 COPY web/package*.json web/
@@ -26,13 +26,13 @@ ARG VITE_BASE=/onframe/
 RUN cd web && VITE_BASE="$VITE_BASE" npx vite build
 
 # ---- server prod deps ----
-FROM node:20-alpine AS server-deps
+FROM node:22-alpine AS server-deps
 WORKDIR /app/web-server
 COPY web-server/package*.json ./
 RUN npm ci --omit=dev
 
 # ---- runtime ----
-FROM node:20-alpine
+FROM node:22-alpine
 WORKDIR /app
 ENV NODE_ENV=production \
     PORT=3004 \
