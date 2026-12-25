@@ -26,7 +26,7 @@ const { normalizeAiResponse } = require(resolve(__dirname, '..', 'web-server', '
 const METRICS_TEXT = JSON.stringify({ summary: 'Degradation-test portrait.' });
 const PROJECT = process.env.VERTEX_PROJECT || process.env.GOOGLE_CLOUD_PROJECT;
 if (!PROJECT) { console.error('Set VERTEX_PROJECT (or GOOGLE_CLOUD_PROJECT) to your GCP project id.'); process.exit(2); }
-const client = createVertexClient({ project: PROJECT, location: 'us-central1', model: 'gemini-2.5-flash' });
+const client = createVertexClient({ project: PROJECT, location: process.env.VERTEX_LOCATION || 'global', model: process.env.VERTEX_MODEL || DEFAULT_MODEL });
 
 async function scoreFile(path) {
   const result = await client.analyze({ photoBuffer: readFileSync(path), metricsText: METRICS_TEXT, photoMimeType: 'image/jpeg' });

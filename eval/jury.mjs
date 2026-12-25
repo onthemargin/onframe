@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // onframe/eval/jury.mjs
 //
-// Independent-grader jury: score the 12 samples with Gemini 2.5 PRO (stronger,
+// Independent-grader jury: score the 12 samples with a Gemini PRO-tier model (stronger,
 // independent of the shipped Flash) using the LIVE production prompt, and
 // measure agreement with the production Flash scores (from the shipped cache).
 // High MAE / maxDiff localizes the categories where a second capable model
@@ -27,11 +27,11 @@ const SHORT = { 'Lighting': 'Light', 'Head Angle & Pose': 'Pose', 'Composition &
 const SAMPLE_DIR = resolve(__dirname, '..', 'web', 'sample');
 const CACHE = JSON.parse(readFileSync(resolve(__dirname, '..', 'web', 'sampleCoaching.data.json'), 'utf8'));
 const METRICS_TEXT = JSON.stringify({ summary: 'Sample portrait (cached coaching).' });
-const PRO_MODEL = process.argv[2] || 'gemini-2.5-pro';
+const PRO_MODEL = process.argv[2] || 'gemini-3.1-pro-preview';
 
 const PROJECT = process.env.VERTEX_PROJECT || process.env.GOOGLE_CLOUD_PROJECT;
 if (!PROJECT) { console.error('Set VERTEX_PROJECT (or GOOGLE_CLOUD_PROJECT) to your GCP project id.'); process.exit(2); }
-const pro = createVertexClient({ project: PROJECT, location: 'us-central1', model: PRO_MODEL });
+const pro = createVertexClient({ project: PROJECT, location: process.env.VERTEX_LOCATION || 'global', model: PRO_MODEL });
 
 function cardsToRow(cards) { return Object.fromEntries(cards.map((c) => [c.category, c.score])); }
 

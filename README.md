@@ -15,7 +15,7 @@ AI-powered portrait photo coaching — analyzes lighting, pose, composition, sha
 
 1. Upload or take a portrait photo (or try a sample)
 2. On-device MediaPipe face + pose detection extracts 478 face landmarks and 33 body points (used for the overlay pins and as geometric grounding)
-3. The downscaled photo + local geometry are sent to Google Vertex AI (Gemini 2.5 Flash), which scores all 6 categories 0–100 with a specific tip each
+3. The downscaled photo + local geometry are sent to Google Vertex AI (Gemini 3.5 Flash), which scores all 6 categories 0–100 with a specific tip each
 4. If Vertex is unavailable, an on-device heuristic synthesizer produces the cards as a fallback — the app still works fully offline
 5. Results render as interactive coaching cards with hotspot pins on the photo
 
@@ -27,7 +27,7 @@ Sample photos use a pre-computed coaching cache (`web/sampleCoaching.data.json`)
 
 - **Frontend:** Vanilla JS ES modules, Vite build
 - **Face detection:** MediaPipe FaceLandmarker + PoseLandmarker (WASM, client-side)
-- **Backend:** Node.js + Express. Scores the photo via Gemini 2.5 Flash on Vertex AI and also serves the built frontend (single self-contained process).
+- **Backend:** Node.js + Express. Scores the photo via Gemini 3.5 Flash on Vertex AI and also serves the built frontend (single self-contained process).
 - **Hosting:** runs standalone as one Node container (see below), or at `/onframe` inside the [app.gyatso.me](https://app.gyatso.me) monorepo via nginx + supervisord.
 
 ## Scoring Categories
@@ -73,8 +73,8 @@ gcloud run deploy onframe --source . --region us-central1 --allow-unauthenticate
 | Env var | Purpose | Default |
 |---|---|---|
 | `VERTEX_PROJECT` | GCP project with Vertex AI enabled — **enables Gemini** | _(unset → local fallback)_ |
-| `VERTEX_LOCATION` | Vertex region | `us-central1` |
-| `VERTEX_MODEL` | model id | `gemini-2.5-flash` |
+| `VERTEX_LOCATION` | Vertex location (`global`, or a region that serves the model) | `global` |
+| `VERTEX_MODEL` | model id | `gemini-3.5-flash` |
 | `BASE_PATH` | path prefix before `/onframe` | _(empty)_ |
 | `VITE_BASE` | build-time base for assets | `/onframe/` |
 | `TRUST_PROXY` | proxy hops to trust for rate limiting | _(off)_ |
@@ -93,7 +93,7 @@ On Cloud Run, the runtime service account's ADC is used automatically — just g
 - Not intended as professional photography advice
 - No warranty of accuracy or fitness for any purpose
 - The scoring algorithms are heuristic-based and may not reflect professional photographic standards
-- OnFrame doesn't retain photos. They're sent to Google Vertex AI (Gemini 2.5 Flash) and discarded after the response — see [Google's Vertex AI data governance](https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance) for how Google handles the request
+- OnFrame doesn't retain photos. They're sent to Google Vertex AI (Gemini 3.5 Flash) and discarded after the response — see [Google's Vertex AI data governance](https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance) for how Google handles the request
 
 ## License
 

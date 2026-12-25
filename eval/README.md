@@ -36,6 +36,8 @@ Two modes:
 # from the onframe repo root
 VERTEX_PROJECT=<your-gcp-project> node eval/eval.mjs
 VERTEX_PROJECT=<your-gcp-project> node eval/eval.mjs -d sample5
+# compare another model (default: the production model on the global endpoint)
+VERTEX_PROJECT=<your-gcp-project> VERTEX_MODEL=gemini-3.8-flash node eval/eval.mjs
 node eval/eval.mjs -h
 ```
 

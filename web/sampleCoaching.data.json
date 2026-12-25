@@ -1,12 +1,228 @@
 {
   "sample1.jpg": {
-    "aiSummary": "The genuine, warm expression is the photo's greatest strength, capturing an authentic moment. The lighting is a bit flat, but the overall composition and sharpness are strong.",
+    "aiSummary": "The background has some slightly distracting industrial shapes. However, the incredibly warm, genuine expression and sharp focus on the eyes make this a powerful portrait.",
     "cards": [
       {
         "category": "Expression & Mood",
         "score": 95,
         "title": "Expression & Mood",
-        "tip": "The genuine, warm smile and engaged eyes create a truly alive moment.",
+        "tip": "Warm, genuine smile with wonderful eye crinkles — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Lighting",
+        "score": 88,
+        "title": "Lighting",
+        "tip": "Soft directional light with clear catchlights — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Sharpness & Focus",
+        "score": 92,
+        "title": "Sharpness & Focus",
+        "tip": "Excellent focus on the eyes and facial details — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Composition & Framing",
+        "score": 85,
+        "title": "Composition & Framing",
+        "tip": "Balanced framing with eyes on the upper third — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Background",
+        "score": 78,
+        "title": "Background",
+        "tip": "Step further from the background to blur the industrial shapes more.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Head Angle & Pose",
+        "score": 88,
+        "title": "Head Angle & Pose",
+        "tip": "Natural head tilt adds warmth and personality — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      }
+    ],
+    "overallScore": 89
+  },
+  "sample2.jpg": {
+    "aiSummary": "The composition leaves excessive empty space above the head. However, the genuine, joyful laugh and beautiful soft background bokeh make this a wonderfully authentic portrait.",
+    "cards": [
+      {
+        "category": "Expression & Mood",
+        "score": 95,
+        "title": "Expression & Mood",
+        "tip": "Joyful, candid laugh with great energy — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Lighting",
+        "score": 88,
+        "title": "Lighting",
+        "tip": "Soft, flattering light with clear catchlights — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Sharpness & Focus",
+        "score": 92,
+        "title": "Sharpness & Focus",
+        "tip": "Crisp focus on the eyes and face — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Composition & Framing",
+        "score": 70,
+        "title": "Composition & Framing",
+        "tip": "Reframe or crop tighter to reduce the empty space above the head.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Background",
+        "score": 85,
+        "title": "Background",
+        "tip": "Beautiful, soft bokeh circles create great separation — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Head Angle & Pose",
+        "score": 90,
+        "title": "Head Angle & Pose",
+        "tip": "Relaxed, natural head tilt that matches the mood — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      }
+    ],
+    "overallScore": 88
+  },
+  "sample3.jpg": {
+    "aiSummary": "The heavy, out-of-focus foreground elements block too much of the frame. However, the subject's candid, mid-conversation expression feels incredibly authentic and alive.",
+    "cards": [
+      {
+        "category": "Expression & Mood",
+        "score": 85,
+        "title": "Expression & Mood",
+        "tip": "Candid, mid-conversation look captures a genuine moment — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Lighting",
+        "score": 72,
+        "title": "Lighting",
+        "tip": "Tilt the glasses slightly to eliminate the blue screen reflection.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Sharpness & Focus",
+        "score": 90,
+        "title": "Sharpness & Focus",
+        "tip": "Crisp focus on the eyes and mustache — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Composition & Framing",
+        "score": 68,
+        "title": "Composition & Framing",
+        "tip": "Lower your camera angle to clear the heavy foreground blur.",
+        "priority": 2,
+        "gearNeeded": []
+      },
+      {
+        "category": "Background",
+        "score": 88,
+        "title": "Background",
+        "tip": "Deep dark background provides excellent subject separation — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Head Angle & Pose",
+        "score": 82,
+        "title": "Head Angle & Pose",
+        "tip": "Natural three-quarter turn with an active gaze — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      }
+    ],
+    "overallScore": 81
+  },
+  "sample4.jpg": {
+    "aiSummary": "Harsh direct sunlight casts deep shadows across the face, obscuring details. However, the genuine, candid smile and natural expression bring wonderful warmth to the portrait.",
+    "cards": [
+      {
+        "category": "Expression & Mood",
+        "score": 92,
+        "title": "Expression & Mood",
+        "tip": "Genuine, candid smile with warm energy — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Lighting",
+        "score": 58,
+        "title": "Lighting",
+        "tip": "Move into open shade to soften the harsh direct sunlight.",
+        "priority": 2,
+        "gearNeeded": []
+      },
+      {
+        "category": "Sharpness & Focus",
+        "score": 90,
+        "title": "Sharpness & Focus",
+        "tip": "Crisp focus on the eyes and facial features — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Composition & Framing",
+        "score": 82,
+        "title": "Composition & Framing",
+        "tip": "Balanced framing with eyes in the upper third — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Background",
+        "score": 88,
+        "title": "Background",
+        "tip": "Soft green bokeh creates clean separation — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Head Angle & Pose",
+        "score": 88,
+        "title": "Head Angle & Pose",
+        "tip": "Natural lean and relaxed head tilt — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      }
+    ],
+    "overallScore": 83
+  },
+  "sample5.jpg": {
+    "aiSummary": "The composition lacks look space, leaving the subject gazing out of the frame. However, the intense, sharp expression creates a powerful and engaging portrait.",
+    "cards": [
+      {
+        "category": "Expression & Mood",
+        "score": 90,
+        "title": "Expression & Mood",
+        "tip": "Intense, focused gaze off-camera creates great drama — leave it.",
         "priority": 3,
         "gearNeeded": []
       },
@@ -14,7 +230,7 @@
         "category": "Lighting",
         "score": 78,
         "title": "Lighting",
-        "tip": "Add a soft light source to one side to create more facial dimension.",
+        "tip": "Soften the key light to reduce the harsh hotspots on the forehead.",
         "priority": 3,
         "gearNeeded": []
       },
@@ -22,301 +238,85 @@
         "category": "Sharpness & Focus",
         "score": 92,
         "title": "Sharpness & Focus",
-        "tip": "The eyes and face are perfectly sharp, capturing every detail.",
+        "tip": "Excellent focus on the eyes and facial hair — leave it.",
         "priority": 3,
         "gearNeeded": []
       },
       {
         "category": "Composition & Framing",
+        "score": 65,
+        "title": "Composition & Framing",
+        "tip": "Reframe to place the negative space in the direction of his gaze.",
+        "priority": 2,
+        "gearNeeded": []
+      },
+      {
+        "category": "Background",
+        "score": 72,
+        "title": "Background",
+        "tip": "Remove the bright specks in the dark background to keep focus on him.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Head Angle & Pose",
         "score": 88,
-        "title": "Composition & Framing",
-        "tip": "The tight crop and eye placement create a strong, focused portrait.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Background",
-        "score": 90,
-        "title": "Background",
-        "tip": "The dark, blurred background provides excellent separation for the subject.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Head Angle & Pose",
-        "score": 85,
         "title": "Head Angle & Pose",
-        "tip": "The natural tilt and turn of the head create a relaxed, engaging pose.",
+        "tip": "Dynamic head turn creates a strong sense of action — leave it.",
         "priority": 3,
         "gearNeeded": []
       }
     ],
-    "overallScore": 88
-  },
-  "sample2.jpg": {
-    "aiSummary": "The lighting leaves the face a bit dim, but the genuine, joyful expression is truly captivating.",
-    "cards": [
-      {
-        "category": "Expression & Mood",
-        "score": 95,
-        "title": "Expression & Mood",
-        "tip": "A genuine, joyful laugh captures a beautiful, authentic moment.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Lighting",
-        "score": 55,
-        "title": "Lighting",
-        "tip": "Turn the subject to face the light for brighter, more even light on the face.",
-        "priority": 2,
-        "gearNeeded": []
-      },
-      {
-        "category": "Sharpness & Focus",
-        "score": 90,
-        "title": "Sharpness & Focus",
-        "tip": "The eyes and face are crisply in focus, capturing the moment clearly.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Composition & Framing",
-        "score": 60,
-        "title": "Composition & Framing",
-        "tip": "Reframe to place the eyes higher, reducing the empty space above the head.",
-        "priority": 2,
-        "gearNeeded": []
-      },
-      {
-        "category": "Background",
-        "score": 95,
-        "title": "Background",
-        "tip": "The background is beautifully blurred, creating excellent subject separation.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Head Angle & Pose",
-        "score": 70,
-        "title": "Head Angle & Pose",
-        "tip": "Encourage a slight forward head tilt to better define the jawline.",
-        "priority": 3,
-        "gearNeeded": []
-      }
-    ],
-    "overallScore": 78
-  },
-  "sample3.jpg": {
-    "aiSummary": "The strong foreground blur significantly distracts from the subject. However, the natural expression and well-executed lighting create an engaging portrait.",
-    "cards": [
-      {
-        "category": "Expression & Mood",
-        "score": 92,
-        "title": "Expression & Mood",
-        "tip": "Engaged eyes and a natural, open expression capture a genuine moment.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Lighting",
-        "score": 88,
-        "title": "Lighting",
-        "tip": "Well-exposed face with clear catchlights and good facial modeling.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Sharpness & Focus",
-        "score": 95,
-        "title": "Sharpness & Focus",
-        "tip": "Crisp focus on the eyes and face captures the moment clearly.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Composition & Framing",
-        "score": 45,
-        "title": "Composition & Framing",
-        "tip": "Reframe to remove the distracting, out-of-focus foreground elements.",
-        "priority": 1,
-        "gearNeeded": []
-      },
-      {
-        "category": "Background",
-        "score": 40,
-        "title": "Background",
-        "tip": "Block or move the bright, blurry foreground elements that compete.",
-        "priority": 1,
-        "gearNeeded": []
-      },
-      {
-        "category": "Head Angle & Pose",
-        "score": 85,
-        "title": "Head Angle & Pose",
-        "tip": "Natural head turn and relaxed posture create an easy, authentic feel.",
-        "priority": 3,
-        "gearNeeded": []
-      }
-    ],
-    "overallScore": 79
-  },
-  "sample4.jpg": {
-    "aiSummary": "Harsh, uneven lighting creates deep shadows on the face. However, the genuine smile and natural expression create a truly authentic moment.",
-    "cards": [
-      {
-        "category": "Expression & Mood",
-        "score": 95,
-        "title": "Expression & Mood",
-        "tip": "The genuine smile and engaged off-camera gaze are truly authentic.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Lighting",
-        "score": 45,
-        "title": "Lighting",
-        "tip": "Move the subject into even, open shade to soften the light.",
-        "priority": 1,
-        "gearNeeded": []
-      },
-      {
-        "category": "Sharpness & Focus",
-        "score": 90,
-        "title": "Sharpness & Focus",
-        "tip": "The eyes and face are crisply in focus, capturing the moment well.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Composition & Framing",
-        "score": 55,
-        "title": "Composition & Framing",
-        "tip": "Reframe to include the top of the head and balance the negative space.",
-        "priority": 2,
-        "gearNeeded": []
-      },
-      {
-        "category": "Background",
-        "score": 90,
-        "title": "Background",
-        "tip": "The blurred green background provides excellent separation and no distraction.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Head Angle & Pose",
-        "score": 85,
-        "title": "Head Angle & Pose",
-        "tip": "The natural tilt and off-camera gaze create an authentic moment.",
-        "priority": 3,
-        "gearNeeded": []
-      }
-    ],
-    "overallScore": 77
-  },
-  "sample5.jpg": {
-    "aiSummary": "This portrait features dramatic lighting and a compelling, intense expression. The sharp focus and clean background enhance the subject's presence.",
-    "cards": [
-      {
-        "category": "Expression & Mood",
-        "score": 93,
-        "title": "Expression & Mood",
-        "tip": "A genuine, intense gaze captures a compelling moment.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Lighting",
-        "score": 92,
-        "title": "Lighting",
-        "tip": "Crisp catchlights and sculpted shadows create a dramatic look.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Sharpness & Focus",
-        "score": 95,
-        "title": "Sharpness & Focus",
-        "tip": "Eyes and facial features are perfectly sharp and clear.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Composition & Framing",
-        "score": 90,
-        "title": "Composition & Framing",
-        "tip": "Intentional off-center framing with good look space.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Background",
-        "score": 95,
-        "title": "Background",
-        "tip": "The dark, blurred background provides excellent subject separation.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Head Angle & Pose",
-        "score": 90,
-        "title": "Head Angle & Pose",
-        "tip": "The natural head turn and gaze create an engaging moment.",
-        "priority": 3,
-        "gearNeeded": []
-      }
-    ],
-    "overallScore": 93
+    "overallScore": 82
   },
   "sample6.jpg": {
-    "aiSummary": "This photo beautifully captures a genuine, joyful expression. The clean lighting and composition enhance the authentic moment.",
+    "aiSummary": "The frame is slightly tight at the bottom. The incredibly genuine, joyful laugh makes this an outstanding, authentic portrait.",
     "cards": [
       {
         "category": "Expression & Mood",
-        "score": 95,
+        "score": 98,
         "title": "Expression & Mood",
-        "tip": "The genuine, joyful laugh captures a truly alive moment.",
+        "tip": "Incredibly genuine, joyful laugh — leave it.",
         "priority": 3,
         "gearNeeded": []
       },
       {
         "category": "Lighting",
-        "score": 85,
+        "score": 88,
         "title": "Lighting",
-        "tip": "Soft, even light beautifully illuminates the subject's face.",
+        "tip": "Soft directional light with clear catchlights — leave it.",
         "priority": 3,
         "gearNeeded": []
       },
       {
         "category": "Sharpness & Focus",
-        "score": 95,
+        "score": 94,
         "title": "Sharpness & Focus",
-        "tip": "The eyes and face are perfectly sharp, capturing every detail of the moment.",
+        "tip": "Crisp focus on the eyes and teeth — leave it.",
         "priority": 3,
         "gearNeeded": []
       },
       {
         "category": "Composition & Framing",
-        "score": 90,
+        "score": 85,
         "title": "Composition & Framing",
-        "tip": "The tight crop and eye placement create an intimate, engaging portrait.",
+        "tip": "Balanced tight framing with eyes on the upper third — leave it.",
         "priority": 3,
         "gearNeeded": []
       },
       {
         "category": "Background",
-        "score": 95,
+        "score": 90,
         "title": "Background",
-        "tip": "The clean, simple background keeps all focus on the subject.",
+        "tip": "Plain, bright backdrop isolates the subject — leave it.",
         "priority": 3,
         "gearNeeded": []
       },
       {
         "category": "Head Angle & Pose",
-        "score": 90,
+        "score": 92,
         "title": "Head Angle & Pose",
-        "tip": "The natural head tilt perfectly complements the joyful expression.",
+        "tip": "Dynamic head tilt and expressive hand placement — leave it.",
         "priority": 3,
         "gearNeeded": []
       }
@@ -324,245 +324,29 @@
     "overallScore": 92
   },
   "sample7.jpg": {
-    "aiSummary": "Harsh, patterned light creates unflattering shadows and a distracting background competes for attention. However, the photo captures a truly genuine and joyful expression.",
+    "aiSummary": "The harsh streak of direct sunlight across the forehead is distracting. However, the genuine, joyful laugh and natural pose create an incredibly authentic and warm portrait.",
     "cards": [
       {
         "category": "Expression & Mood",
         "score": 95,
         "title": "Expression & Mood",
-        "tip": "A truly genuine and joyful moment, full of life.",
+        "tip": "Wonderfully genuine, joyful laugh — leave it.",
         "priority": 3,
         "gearNeeded": []
       },
       {
         "category": "Lighting",
-        "score": 30,
+        "score": 52,
         "title": "Lighting",
-        "tip": "Move the subject into even, open shade to avoid harsh light patterns.",
-        "priority": 1,
-        "gearNeeded": []
-      },
-      {
-        "category": "Sharpness & Focus",
-        "score": 80,
-        "title": "Sharpness & Focus",
-        "tip": "The face and hand are crisp, capturing the moment clearly.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Composition & Framing",
-        "score": 70,
-        "title": "Composition & Framing",
-        "tip": "Reframe to show more of the face while maintaining the candid moment.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Background",
-        "score": 45,
-        "title": "Background",
-        "tip": "Find a simpler, more uniform background to keep focus on the subject.",
-        "priority": 1,
-        "gearNeeded": []
-      },
-      {
-        "category": "Head Angle & Pose",
-        "score": 85,
-        "title": "Head Angle & Pose",
-        "tip": "A natural and relaxed head position that suits the moment.",
-        "priority": 3,
-        "gearNeeded": []
-      }
-    ],
-    "overallScore": 69
-  },
-  "sample8.jpg": {
-    "aiSummary": "The genuine, joyful expression is the clear strength of this portrait. The overall execution is clean, with good focus and background separation.",
-    "cards": [
-      {
-        "category": "Expression & Mood",
-        "score": 95,
-        "title": "Expression & Mood",
-        "tip": "A genuine, alive moment with engaged eyes.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Lighting",
-        "score": 80,
-        "title": "Lighting",
-        "tip": "Even, soft light illuminates the face well.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Sharpness & Focus",
-        "score": 90,
-        "title": "Sharpness & Focus",
-        "tip": "Eyes and face are crisp and perfectly in focus.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Composition & Framing",
-        "score": 85,
-        "title": "Composition & Framing",
-        "tip": "Well-framed with eyes placed nicely in the upper third.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Background",
-        "score": 88,
-        "title": "Background",
-        "tip": "Softly blurred background provides excellent subject separation.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Head Angle & Pose",
-        "score": 85,
-        "title": "Head Angle & Pose",
-        "tip": "Natural head tilt adds to the relaxed feel.",
-        "priority": 3,
-        "gearNeeded": []
-      }
-    ],
-    "overallScore": 88
-  },
-  "sample9.jpg": {
-    "aiSummary": "The lighting on the face is a bit harsh and uneven, creating strong shadows. However, the subject's expression is genuinely joyful and alive.",
-    "cards": [
-      {
-        "category": "Expression & Mood",
-        "score": 95,
-        "title": "Expression & Mood",
-        "tip": "A genuine, alive moment with infectious joy.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Lighting",
-        "score": 65,
-        "title": "Lighting",
-        "tip": "Move the subject into softer, more even light to avoid harsh shadows.",
+        "tip": "Block the direct sun to prevent harsh light streaks across the face.",
         "priority": 2,
         "gearNeeded": []
       },
       {
         "category": "Sharpness & Focus",
-        "score": 90,
-        "title": "Sharpness & Focus",
-        "tip": "Eyes are crisp and in sharp focus, capturing the moment clearly.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Composition & Framing",
-        "score": 80,
-        "title": "Composition & Framing",
-        "tip": "Well-framed with the subject prominently placed in the shot.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Background",
         "score": 88,
-        "title": "Background",
-        "tip": "Softly blurred background provides excellent separation from the subject.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Head Angle & Pose",
-        "score": 85,
-        "title": "Head Angle & Pose",
-        "tip": "Relaxed head turn and engaged gaze create a natural feel.",
-        "priority": 3,
-        "gearNeeded": []
-      }
-    ],
-    "overallScore": 84
-  },
-  "sample10.jpg": {
-    "aiSummary": "The genuine, joyful expression is a strong asset. Improve facial lighting to better reveal details and add dimension.",
-    "cards": [
-      {
-        "category": "Expression & Mood",
-        "score": 95,
-        "title": "Expression & Mood",
-        "tip": "The genuine, joyful expression is perfectly captured.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Lighting",
-        "score": 55,
-        "title": "Lighting",
-        "tip": "Add more light to the face to reveal details and create better dimension.",
-        "priority": 2,
-        "gearNeeded": []
-      },
-      {
-        "category": "Sharpness & Focus",
-        "score": 90,
         "title": "Sharpness & Focus",
-        "tip": "The face and eyes are crisply in focus, capturing every detail.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Composition & Framing",
-        "score": 88,
-        "title": "Composition & Framing",
-        "tip": "The subject is well-framed with eyes placed effectively in the upper third.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Background",
-        "score": 92,
-        "title": "Background",
-        "tip": "The clean, blurred background provides excellent separation for the subject.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Head Angle & Pose",
-        "score": 85,
-        "title": "Head Angle & Pose",
-        "tip": "The natural tilt and turn of the head perfectly convey the candid moment.",
-        "priority": 3,
-        "gearNeeded": []
-      }
-    ],
-    "overallScore": 84
-  },
-  "sample11.jpg": {
-    "aiSummary": "Harsh, uneven lighting creates strong shadows and blown highlights on the face. The subject's genuine, joyful expression is the photo's strongest asset.",
-    "cards": [
-      {
-        "category": "Expression & Mood",
-        "score": 95,
-        "title": "Expression & Mood",
-        "tip": "The genuine, joyful expression creates a truly authentic and engaging moment.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Lighting",
-        "score": 45,
-        "title": "Lighting",
-        "tip": "Move into softer, more even light to avoid harsh shadows.",
-        "priority": 1,
-        "gearNeeded": []
-      },
-      {
-        "category": "Sharpness & Focus",
-        "score": 80,
-        "title": "Sharpness & Focus",
-        "tip": "The face is sharp, capturing the details of the genuine moment.",
+        "tip": "Crisp focus on the face and hand — leave it.",
         "priority": 3,
         "gearNeeded": []
       },
@@ -570,61 +354,7 @@
         "category": "Composition & Framing",
         "score": 85,
         "title": "Composition & Framing",
-        "tip": "The tight crop effectively focuses attention on the subject's expression.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Background",
-        "score": 90,
-        "title": "Background",
-        "tip": "The clean, simple background keeps all focus on the subject.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Head Angle & Pose",
-        "score": 80,
-        "title": "Head Angle & Pose",
-        "tip": "The natural tilt and relaxed pose contribute to an authentic moment.",
-        "priority": 3,
-        "gearNeeded": []
-      }
-    ],
-    "overallScore": 79
-  },
-  "sample12.jpg": {
-    "aiSummary": "The expression is genuinely warm and engaging, making the subject feel present. The background, while blurred, has a texture that slightly competes for attention.",
-    "cards": [
-      {
-        "category": "Expression & Mood",
-        "score": 93,
-        "title": "Expression & Mood",
-        "tip": "The genuine smile and engaged eyes create a truly authentic and warm moment.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Lighting",
-        "score": 78,
-        "title": "Lighting",
-        "tip": "Add a soft light source slightly to the side to create more facial dimension.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Sharpness & Focus",
-        "score": 95,
-        "title": "Sharpness & Focus",
-        "tip": "The eyes are perfectly sharp, drawing the viewer directly into the portrait.",
-        "priority": 3,
-        "gearNeeded": []
-      },
-      {
-        "category": "Composition & Framing",
-        "score": 90,
-        "title": "Composition & Framing",
-        "tip": "The tight framing and eye placement create an intimate and engaging portrait.",
+        "tip": "Tight, intimate framing that keeps the focus on the emotion — leave it.",
         "priority": 3,
         "gearNeeded": []
       },
@@ -632,7 +362,115 @@
         "category": "Background",
         "score": 75,
         "title": "Background",
-        "tip": "Increase the aperture or step closer to blur the background more completely.",
+        "tip": "Step further from the patterned screen to blur it more.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Head Angle & Pose",
+        "score": 88,
+        "title": "Head Angle & Pose",
+        "tip": "Natural tilt and relaxed hand placement — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      }
+    ],
+    "overallScore": 81
+  },
+  "sample8.jpg": {
+    "aiSummary": "The slightly flat, cool lighting lacks warmth and dimension. However, the incredibly joyful and authentic laugh creates a powerful, portfolio-grade moment.",
+    "cards": [
+      {
+        "category": "Expression & Mood",
+        "score": 95,
+        "title": "Expression & Mood",
+        "tip": "Incredible, genuine laugh with great eye engagement — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Lighting",
+        "score": 74,
+        "title": "Lighting",
+        "tip": "Add a reflector to bounce warm light back onto the face.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Sharpness & Focus",
+        "score": 90,
+        "title": "Sharpness & Focus",
+        "tip": "Crisp focus on the eyes and face — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Composition & Framing",
+        "score": 78,
+        "title": "Composition & Framing",
+        "tip": "Shift the camera slightly to place the subject off-center.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Background",
+        "score": 88,
+        "title": "Background",
+        "tip": "Soft background blur provides excellent separation — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Head Angle & Pose",
+        "score": 88,
+        "title": "Head Angle & Pose",
+        "tip": "Relaxed shoulders and natural head tilt — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      }
+    ],
+    "overallScore": 86
+  },
+  "sample9.jpg": {
+    "aiSummary": "The composition awkwardly cuts off the lap, but the incredibly joyful, authentic laugh and warm golden hour light make this a stellar, lively portrait.",
+    "cards": [
+      {
+        "category": "Expression & Mood",
+        "score": 96,
+        "title": "Expression & Mood",
+        "tip": "Incredibly joyful, authentic laugh with great energy — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Lighting",
+        "score": 88,
+        "title": "Lighting",
+        "tip": "Warm golden hour light with soft facial modeling — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Sharpness & Focus",
+        "score": 90,
+        "title": "Sharpness & Focus",
+        "tip": "Crisp focus on the eyes and face — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Composition & Framing",
+        "score": 78,
+        "title": "Composition & Framing",
+        "tip": "Reframe slightly lower to avoid cutting off the lap mid-thigh.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Background",
+        "score": 82,
+        "title": "Background",
+        "tip": "Beautifully blurred foliage creates soft separation — leave it.",
         "priority": 3,
         "gearNeeded": []
       },
@@ -640,11 +478,173 @@
         "category": "Head Angle & Pose",
         "score": 92,
         "title": "Head Angle & Pose",
-        "tip": "The natural tilt and hand placement create a relaxed, engaging pose.",
+        "tip": "Natural tilt and relaxed lean on the bench — leave it.",
         "priority": 3,
         "gearNeeded": []
       }
     ],
-    "overallScore": 88
+    "overallScore": 89
+  },
+  "sample10.jpg": {
+    "aiSummary": "The vertical line in the background slightly cuts through the composition. The joyful, candid laugh and natural pose create an incredibly authentic and engaging portrait.",
+    "cards": [
+      {
+        "category": "Expression & Mood",
+        "score": 95,
+        "title": "Expression & Mood",
+        "tip": "Incredibly genuine, joyful laugh — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Lighting",
+        "score": 88,
+        "title": "Lighting",
+        "tip": "Soft directional light highlights the face beautifully — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Sharpness & Focus",
+        "score": 90,
+        "title": "Sharpness & Focus",
+        "tip": "Sharp focus on the eyes and glasses — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Composition & Framing",
+        "score": 90,
+        "title": "Composition & Framing",
+        "tip": "Excellent eye placement and balanced headroom — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Background",
+        "score": 78,
+        "title": "Background",
+        "tip": "Shift your angle slightly to avoid the vertical line behind the head.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Head Angle & Pose",
+        "score": 92,
+        "title": "Head Angle & Pose",
+        "tip": "Dynamic head tilt and relaxed hand placement — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      }
+    ],
+    "overallScore": 90
+  },
+  "sample11.jpg": {
+    "aiSummary": "The harsh shadow cast by the hand across the forehead is distracting, but the wonderfully genuine, joyful laugh makes this a highly authentic and engaging portrait.",
+    "cards": [
+      {
+        "category": "Expression & Mood",
+        "score": 92,
+        "title": "Expression & Mood",
+        "tip": "Wonderfully genuine, joyful laugh with real warmth — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Lighting",
+        "score": 72,
+        "title": "Lighting",
+        "tip": "Block the direct sun or adjust the hand to avoid harsh shadows on the face.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Sharpness & Focus",
+        "score": 90,
+        "title": "Sharpness & Focus",
+        "tip": "Crisp focus on the eyes and facial features — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Composition & Framing",
+        "score": 85,
+        "title": "Composition & Framing",
+        "tip": "Balanced framing with the eyes placed well in the upper third — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Background",
+        "score": 88,
+        "title": "Background",
+        "tip": "Clean, minimalist background provides excellent separation — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Head Angle & Pose",
+        "score": 88,
+        "title": "Head Angle & Pose",
+        "tip": "Relaxed head tilt and natural hand placement — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      }
+    ],
+    "overallScore": 86
+  },
+  "sample12.jpg": {
+    "aiSummary": "The busy leaf patterns in the background compete slightly with the subject. However, the warm, genuine expression and beautiful catchlights create an incredibly engaging portrait.",
+    "cards": [
+      {
+        "category": "Expression & Mood",
+        "score": 88,
+        "title": "Expression & Mood",
+        "tip": "A warm, genuine smile with highly engaged eyes — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Lighting",
+        "score": 85,
+        "title": "Lighting",
+        "tip": "Crisp catchlights and soft, warm modeling on the face — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Sharpness & Focus",
+        "score": 90,
+        "title": "Sharpness & Focus",
+        "tip": "Perfect focus on the eyes and eyelashes — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Composition & Framing",
+        "score": 88,
+        "title": "Composition & Framing",
+        "tip": "Tight, balanced framing with eyes on the upper third — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Background",
+        "score": 74,
+        "title": "Background",
+        "tip": "Step further from the foliage to blur the busy leaf patterns more.",
+        "priority": 3,
+        "gearNeeded": []
+      },
+      {
+        "category": "Head Angle & Pose",
+        "score": 86,
+        "title": "Head Angle & Pose",
+        "tip": "Symmetrical hand-on-chin pose creates a relaxed frame — leave it.",
+        "priority": 3,
+        "gearNeeded": []
+      }
+    ],
+    "overallScore": 86
   }
 }

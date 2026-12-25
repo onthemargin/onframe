@@ -25,15 +25,15 @@ import { medianCards } from './lib.mjs';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const require = createRequire(join(__dirname, '..', 'web-server', 'package.json'));
 
-const { createVertexClient } = require(resolve(__dirname, '..', 'web-server', 'vertex.js'));
+const { createVertexClient, DEFAULT_MODEL } = require(resolve(__dirname, '..', 'web-server', 'vertex.js'));
 const { normalizeAiResponse, computeOverallScore } = require(resolve(__dirname, '..', 'web-server', 'server.js'));
 
 const RUNS = Number(process.env.CACHE_RUNS) || 3; // median-of-N kills run-to-run variance
 
 const PROJECT = process.env.VERTEX_PROJECT || process.env.GOOGLE_CLOUD_PROJECT;
 if (!PROJECT) { console.error('Set VERTEX_PROJECT (or GOOGLE_CLOUD_PROJECT) to your GCP project id.'); process.exit(2); }
-const LOCATION = 'us-central1';
-const MODEL = 'gemini-2.5-flash';
+const LOCATION = process.env.VERTEX_LOCATION || 'global';
+const MODEL = process.env.VERTEX_MODEL || DEFAULT_MODEL;
 const SAMPLE_DIR = resolve(__dirname, '..', 'web', 'sample');
 const OUT_PATH = resolve(__dirname, '..', 'web', 'sampleCoaching.data.json');
 

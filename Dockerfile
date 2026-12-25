@@ -39,7 +39,7 @@ ENV NODE_ENV=production \
     HOST=0.0.0.0 \
     BASE_PATH= \
     STATIC_DIR=/app/web/dist \
-    VERTEX_LOCATION=us-central1 \
+    VERTEX_LOCATION=global \
     TRUST_PROXY=1
 COPY --from=server-deps /app/web-server/node_modules ./web-server/node_modules
 COPY web-server/server.js web-server/vertex.js web-server/package.json ./web-server/

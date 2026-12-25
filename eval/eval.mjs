@@ -29,15 +29,15 @@ const require = createRequire(
 const { GoogleAuth } = require('google-auth-library');
 // Import the LIVE production prompt + builder so the harness always evaluates
 // exactly what ships (no hand-copied duplicate to drift out of sync).
-const { buildPrompt } = require(resolve(__dirname, '..', 'web-server', 'vertex.js'));
+const { buildRequestBody, vertexUrl, DEFAULT_MODEL } = require(resolve(__dirname, '..', 'web-server', 'vertex.js'));
 
 // ---------- config ----------
 
 const PROJECT = process.env.VERTEX_PROJECT || process.env.GOOGLE_CLOUD_PROJECT;
 if (!PROJECT) { console.error('Set VERTEX_PROJECT (or GOOGLE_CLOUD_PROJECT) to your GCP project id.'); process.exit(2); }
-const LOCATION = 'us-central1';
-const MODEL = 'gemini-2.5-flash';
-const VERTEX_URL = `https://${LOCATION}-aiplatform.googleapis.com/v1/projects/${PROJECT}/locations/${LOCATION}/publishers/google/models/${MODEL}:generateContent`;
+const LOCATION = process.env.VERTEX_LOCATION || 'global';
+const MODEL = process.env.VERTEX_MODEL || DEFAULT_MODEL;
+const VERTEX_URL = vertexUrl({ project: PROJECT, location: LOCATION, model: MODEL });
 
 const SAMPLE_DIR = resolve(__dirname, '..', 'web', 'sample');
 const LABELS_PATH = resolve(__dirname, 'labels.json');
@@ -90,25 +90,8 @@ async function getAccessToken() {
 }
 
 async function callVertex({ token, photoBuffer, metricsText }) {
-  const body = {
-    contents: [
-      {
-        role: 'user',
-        parts: [
-          { text: buildPrompt(metricsText) },
-          { inlineData: { mimeType: 'image/jpeg', data: photoBuffer.toString('base64') } },
-        ],
-      },
-    ],
-    generationConfig: {
-      // Mirror production vertex.js: near-deterministic, full output budget.
-      temperature: 0.1,
-      seed: 1,
-      maxOutputTokens: 4096,
-      topP: 0.95,
-      responseMimeType: 'application/json',
-    },
-  };
+  // The exact production request (prompt, schema, generationConfig) — no copy to drift.
+  const body = buildRequestBody({ photoBuffer, metricsText, photoMimeType: 'image/jpeg' });
 
   const response = await fetch(VERTEX_URL, {
     method: 'POST',

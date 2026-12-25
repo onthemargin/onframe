@@ -4,7 +4,7 @@ Living doc for how OnFrame scores portraits, how the rubric is grounded, how it'
 validated, and what's still imperfect. Last updated 2026-06-21.
 
 ## How scoring works now (cloud-primary)
-Gemini 2.5 Flash on Vertex AI scores all **6 categories 0–100** directly from the
+Gemini 3.5 Flash on Vertex AI (global endpoint) scores all **6 categories 0–100** directly from the
 photo (incl. Sharpness). The local MediaPipe/canvas synthesizer is only a
 fallback (Vertex down) + the overlay-pin geometry provider. Weighted overall:
 Lighting .30 · Head Angle & Pose .25 · Composition .20 · Sharpness .15 ·
@@ -13,6 +13,26 @@ keys>:{score,tip}}}` (`web-server/vertex.js`).
 
 Sample photos use a pre-pulled cache (`web/sampleCoaching.data.json`); only user
 uploads hit Vertex live. Uploads are downscaled to 1536px (`web/downscale.js`).
+
+## Model choice (2026-12-25)
+Moved `gemini-2.5-flash` → `gemini-3.5-flash` (2.5 Flash is past its published
+Vertex retirement date). All eval scripts now take `VERTEX_MODEL` /
+`VERTEX_LOCATION` from the environment and default to the production model.
+Measured on the 12 samples through the production request path:
+
+| Model | MAE vs labels | Same-photo overall spread (4 runs × 6 photos) | Degradation | p50 latency |
+|---|---|---|---|---|
+| gemini-2.5-flash | 6.3 | mean 3.2, max 19 | 0/6 | 17s |
+| **gemini-3.5-flash** | **5.1** | **mean 1.3, max 4** | 1/6 | 18s |
+| gemini-3.8-flash | 9.5 | mean 13.5, max 21 | 2/6 | 22s |
+| gemini-3.1-pro-preview | 7.7 | not measured | not measured | 24s |
+
+**3.8 Flash is not usable for single-shot scoring yet:** the same photo lands in
+one of two bands (~69 or ~88 overall) from run to run, at LOW / MEDIUM / HIGH
+thinking and with or without `temperature`/`seed`. It does show the least
+category bleed in the degradation test, so re-check it after any prompt rewrite.
+Caveats: labels are AI-graded and N=12, so MAE is directional; the spread and
+degradation numbers do not depend on the labels.
 
 ## The rubric is web-grounded (not intuition)
 Lighting and composition were the model's weakest, most self-inconsistent axes,

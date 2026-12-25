@@ -2,7 +2,7 @@
 const express   = require('express');
 const rateLimit = require('express-rate-limit');
 const multer    = require('multer');
-const { createVertexClient, DEFAULT_MODEL } = require('./vertex.js');
+const { createVertexClient, DEFAULT_MODEL, DEFAULT_LOCATION } = require('./vertex.js');
 
 const PORT = process.env.PORT || 3004;
 const HOST = process.env.HOST || '127.0.0.1';
@@ -360,7 +360,7 @@ function buildUpload() {
 function createApp({
   vertexClient = null,
   vertexProject = process.env.VERTEX_PROJECT,
-  vertexLocation = process.env.VERTEX_LOCATION || 'us-central1',
+  vertexLocation = process.env.VERTEX_LOCATION || DEFAULT_LOCATION,
   vertexModel = process.env.VERTEX_MODEL || DEFAULT_MODEL,
   basePath = process.env.BASE_PATH || '',
   trustProxy = process.env.TRUST_PROXY,
